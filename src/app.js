@@ -7,7 +7,7 @@ const helmet = require('helmet');
 const bodyParser = require('body-parser');
 const { notFound, errorHandler } = require('./middlewares');
 
-
+// b2
 const app = express();
  
 app.use(helmet());
@@ -20,6 +20,6 @@ app.use('/api/employees', employees);
 
 app.use(notFound);
 app.use(errorHandler);
-// dsfgvfd
+
 
 module.exports = app;
